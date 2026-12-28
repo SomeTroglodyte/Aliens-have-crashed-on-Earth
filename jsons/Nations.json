@@ -33,7 +33,7 @@
         "uniqueName": "Brainiacs",
 		"uniques": [
             "[-33]% Production when constructing [Military] units [in all cities]",
-            "Double quantity of [Uranium] produced",
+            "[+100]% [Uranium] resource production",
             "[Military] units gain the [Quick Study] promotion",
             "[+4 Gold] from every [Academy]",
             "[Land] units gain the [Cold heart] promotion",
@@ -48,6 +48,6 @@
 			"Q'Phulnoith","Q'Creved","Q'Xirqen","Q'Gax","Q'Threqals","Q'Bhilmuk","Q'Mazea","Q'Zomirs","Q'Drorkrex","Q'Honkrath",
 			"Q'Zulgra","Q'Vahars","Q'Crindith","Q'Raavraes","Q'Bhoknais","Qho'Qru","Q'Dateatz","Q'Elnad","Q'Izien","Qol'Ell",
 			"Q'Dhihien","Q'Naquiel","Q'Ugneon","Q'Straquks","Q'Nulptr","Q'Ohfahl"],
-        "civilopediaText":[{"text":"We come in peace!","color":"822","header":1,"centered":true},{"separator":true}]
+        "civilopediaText":[{"text":"We come in peace!","color":"#822","header":1,"centered":true},{"separator":true}]
 	}
 ]

@@ -7,9 +7,9 @@
 		"happiness": 12,
 		"culture": 12,
 		"science": 12,
-		"maintenance": 96,
+		"maintenance": 192,
 		"isNationalWonder": true,
-        "uniques": ["Requires a [Colosseum] in all cities"],
+        "uniques": ["Only available <if [Colosseum] is constructed in all [non-[Resisting]] cities>"],
 		"requiredTech": "Horseback Riding",
         "civilopediaText":[{"text":"While extremely entertaining and stimulating, the Holodeck's energy consumption is at a premium. Still, this is the only major component the Aliens bothered to retreive from their crashed spaceship and jury-rig to some functionality."}]
 	},
@@ -23,6 +23,6 @@
 		"maintenance": 2,
 		"uniques": ["[33]% Food is carried over after population increases [in this city]", "[+15]% growth [in this city] <when at war>"],
 		"requiredTech": "Engineering",
-        "civilopediaText":[{"text":"While the Aliens do sport a vigorous libido, their minds are too perverted to conentrate on procreation. To avoid extinction, they've come up with these tanks, which essentially contain a living embryo-producing bioconstruct engineered from their own genome."}]
+        "civilopediaText":[{"text":"While the Aliens do sport a vigorous libido, their minds are too perverted to concentrate on procreation. To avoid extinction, they've come up with these tanks, which essentially contain a living embryo-producing bioconstruct engineered from their own genome."}]
 	}
 ]

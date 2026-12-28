@@ -55,11 +55,10 @@
 		"type": "NaturalWonder",
 		"food": 6,
 		"occursOn": ["Plains"],
-		"uniques": ["Must be adjacent to [0] [Coast] tiles"],
+		"uniques": ["Must be adjacent to [0] [Coast] tiles", "Fresh water"],
 		"turnsInto": "Mountain",
 		"impassable": true,
 		"unbuildable": true,
-		"uniques": ["Fresh water"],
 		"weight": 10
 	},
 	{
